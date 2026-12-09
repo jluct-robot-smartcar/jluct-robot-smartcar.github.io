@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>机器人和智能车实验室 | 吉林化工大学</title>
+    <link rel="icon" type="image/png" href="icon.png?v=20261209">
     <!-- FontAwesome for Premium Academic Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
@@ -520,6 +521,9 @@
             color: #4b5563;
         }
 
+        .award-event { font-weight: 500; color: #1f2937; }
+        .award-team { display: block; margin-top: 4px; color: #64748b; font-size: 12px; }
+
         tr:nth-child(even) { background-color: #fafafa; }
 
         .badge-prize {
@@ -592,7 +596,7 @@
         <div class="sidebar">
             <div class="profile-img-container">
                 <!-- 自适应图片且自带优雅 fallback 的 Logo 块 -->
-                <img src="icon.png" alt="机器人和智能车实验室 Logo" onerror="this.onerror=null; this.src='https://placehold.co/280x240/003e7e/ffffff?text=JLUCT+Robot+Lab';">
+                        <img src="icon.png?v=20261209" alt="机器人和智能车实验室 Logo" onerror="this.onerror=null; this.src='https://placehold.co/280x240/003e7e/ffffff?text=JLUCT+Robot+Lab';">
             </div>
             <div class="sidebar-info">
                 <h2>机器人和智能车实验室</h2>
@@ -748,17 +752,17 @@
             <div class="content-section" id="awards">
                 <div class="section-title">带教成果与学生荣誉 (Student Awards)</div>
                 <p class="bio-text" style="margin-bottom: 15px;">
-                    本实验室持续开展学科竞赛与工程实践，以下为已核实的省级、区域级及国家级获奖信息。
+                    以下为 2025—2026 年已核实的获奖记录，保留班级信息；获奖级别按来源材料标注。
                 </p>
 
                 <!-- 交互式动态筛选控件 -->
                 <div class="filter-controls">
-                    <input type="text" id="award-search" class="search-box" placeholder="🔍 输入姓名、班级、赛项或奖项筛选...">
+                    <input type="text" id="award-search" class="search-box" placeholder="🔍 输入姓名、班级、赛项、团队或奖项筛选...">
                     <div class="filter-btns">
                         <button class="filter-btn active" data-filter="all">全部展示</button>
                         <button class="filter-btn" data-filter="prov1">省级一等奖</button>
                         <button class="filter-btn" data-filter="prov23">省级二/三等奖</button>
-                        <button class="filter-btn" data-filter="national">区域赛及国家级</button>
+                        <button class="filter-btn" data-filter="regional">区域赛、分赛区及国家级</button>
                     </div>
                 </div>
 
@@ -768,242 +772,86 @@
                             <tr>
                                 <th style="width: 80px;">姓名</th>
                                 <th style="width: 100px;">班级</th>
-                                <th style="width: 100px;">学号</th>
-                                <th>获奖时间、赛项名称及情况</th>
+                                <th>年份、比赛及团队/作品</th>
                                 <th style="width: 120px;">级别</th>
                                 <th style="width: 100px;">指导教师</th>
                             </tr>
                         </thead>
                         <tbody>
-                            <!-- 2025-2026 新增：依据证书原件核实 -->
-                            <tr class="award-row prov1">
-                                <td>尹健</td><td>-</td><td>-</td>
-                                <td>2026年第六届吉林省大学生人工智能创新大赛全地形机器人自主创新设计比赛</td>
-                                <td><span class="badge-prize">省级一等奖</span></td><td>刘芳正</td>
-                            </tr>
-                            <tr class="award-row prov1">
-                                <td>赵松</td><td>-</td><td>-</td>
-                                <td>2026年第六届吉林省大学生人工智能创新大赛全地形机器人自主创新设计比赛</td>
-                                <td><span class="badge-prize">省级一等奖</span></td><td>刘芳正</td>
-                            </tr>
-                            <tr class="award-row prov1">
-                                <td>李梦娜</td><td>-</td><td>-</td>
-                                <td>2026年第六届吉林省大学生人工智能创新大赛全地形机器人自主创新设计比赛</td>
-                                <td><span class="badge-prize">省级一等奖</span></td><td>刘芳正</td>
-                            </tr>
-                            <tr class="award-row prov1">
-                                <td>朱佳妮</td><td>-</td><td>-</td>
-                                <td>2026年第六届吉林省大学生人工智能创新大赛全地形机器人自主创新设计比赛</td>
-                                <td><span class="badge-prize">省级一等奖</span></td><td>刘芳正</td>
-                            </tr>
-                            <tr class="award-row prov1">
-                                <td>郭栩晖</td><td>-</td><td>-</td>
-                                <td>2026年第六届吉林省大学生人工智能创新大赛全地形机器人自主创新设计比赛</td>
-                                <td><span class="badge-prize">省级一等奖</span></td><td>罗旗</td>
-                            </tr>
-                            <tr class="award-row prov1">
-                                <td>张鸿展</td><td>-</td><td>-</td><td>2026年第六届吉林省大学生人工智能创新大赛全地形机器人自主创新设计比赛</td>
-                                <td><span class="badge-prize">省级一等奖</span></td><td>罗旗</td>
-                            </tr>
-                            <tr class="award-row prov1">
-                                <td>王佳帅</td><td>-</td><td>-</td><td>2026年第六届吉林省大学生人工智能创新大赛全地形机器人自主创新设计比赛</td>
-                                <td><span class="badge-prize">省级一等奖</span></td><td>罗旗</td>
-                            </tr>
-                            <tr class="award-row prov1">
-                                <td>任丽娜</td><td>-</td><td>-</td><td>2026年第六届吉林省大学生人工智能创新大赛全地形机器人自主创新设计比赛</td>
-                                <td><span class="badge-prize">省级一等奖</span></td><td>罗旗</td>
-                            </tr>
-                            <tr class="award-row regional">
-                                <td>尹健</td><td>-</td><td>-</td><td>2026年第十七届中国大学生服务外包创新创业大赛人工智能专项赛道北部区域赛</td>
-                                <td><span class="badge-prize-blue">区域赛二等奖</span></td><td>罗旗</td>
-                            </tr>
-                            <tr class="award-row regional">
-                                <td>王佳帅</td><td>-</td><td>-</td><td>2026年第十七届中国大学生服务外包创新创业大赛人工智能专项赛道北部区域赛</td>
-                                <td><span class="badge-prize-blue">区域赛二等奖</span></td><td>罗旗</td>
-                            </tr>
-                            <tr class="award-row regional">
-                                <td>尹健</td><td>-</td><td>-</td><td>2026年第十七届中国大学生服务外包创新创业大赛人工智能专项赛道</td>
-                                <td><span class="badge-prize-blue">国家级三等奖</span></td><td>罗旗</td>
-                            </tr>
-                            <tr class="award-row regional">
-                                <td>王佳帅</td><td>-</td><td>-</td><td>2026年第十七届中国大学生服务外包创新创业大赛人工智能专项赛道</td>
-                                <td><span class="badge-prize-blue">国家级三等奖</span></td><td>罗旗</td>
-                            </tr>
-                            <!-- 仿人机器人任务赛省级获奖：仅录入用户提供截图可辨识的名单 -->
-                            <tr class="award-row prov23"><td>任祥宇</td><td>-</td><td>-</td><td>2026年仿人机器人任务赛（队伍：队长说的对）</td><td><span class="badge-prize-blue">省级二等奖</span></td><td>罗旗</td></tr>
-                            <tr class="award-row prov23"><td>张旭</td><td>-</td><td>-</td><td>2026年仿人机器人任务赛（队伍：队长说的对）</td><td><span class="badge-prize-blue">省级二等奖</span></td><td>罗旗</td></tr>
-                            <tr class="award-row prov23"><td>汤思仪</td><td>-</td><td>-</td><td>2026年仿人机器人任务赛（队伍：队长说的对）</td><td><span class="badge-prize-blue">省级二等奖</span></td><td>罗旗</td></tr>
-                            <tr class="award-row prov23"><td>金家贺</td><td>-</td><td>-</td><td>2026年仿人机器人任务赛（队伍：张旭说的都对）</td><td><span class="badge-prize-blue">省级二等奖</span></td><td>罗旗</td></tr>
-                            <tr class="award-row prov23"><td>杨傲康</td><td>-</td><td>-</td><td>2026年仿人机器人任务赛（队伍：张旭说的都对）</td><td><span class="badge-prize-blue">省级二等奖</span></td><td>罗旗</td></tr>
-                            <tr class="award-row prov23"><td>王珊珊</td><td>-</td><td>-</td><td>2026年仿人机器人任务赛（队伍：张旭说的都对）</td><td><span class="badge-prize-blue">省级二等奖</span></td><td>罗旗</td></tr>
-                            <tr class="award-row prov23"><td>黄丹凤</td><td>-</td><td>-</td><td>2026年仿人机器人任务赛（队伍：摸鱼大队）</td><td><span class="badge-prize-blue">省级三等奖</span></td><td>刘芳正</td></tr>
-                            <tr class="award-row prov23"><td>骆思宇</td><td>-</td><td>-</td><td>2026年仿人机器人任务赛（队伍：摸鱼大队）</td><td><span class="badge-prize-blue">省级三等奖</span></td><td>刘芳正</td></tr>
-                            <tr class="award-row prov23"><td>赵菊彤</td><td>-</td><td>-</td><td>2026年仿人机器人任务赛（队伍：摸鱼大队）</td><td><span class="badge-prize-blue">省级三等奖</span></td><td>刘芳正</td></tr>
-                            <tr class="award-row prov23"><td>孟天宇</td><td>-</td><td>-</td><td>2026年仿人机器人任务赛（队伍：摸鱼小队）</td><td><span class="badge-prize-blue">省级三等奖</span></td><td>刘芳正</td></tr>
-                            <tr class="award-row prov23"><td>魏柳</td><td>-</td><td>-</td><td>2026年仿人机器人任务赛（队伍：摸鱼小队）</td><td><span class="badge-prize-blue">省级三等奖</span></td><td>刘芳正</td></tr>
-                            <tr class="award-row prov23"><td>梁娇娇</td><td>-</td><td>-</td><td>2026年仿人机器人任务赛（队伍：摸鱼小队）</td><td><span class="badge-prize-blue">省级三等奖</span></td><td>刘芳正</td></tr>
-                            <tr class="award-row prov23"><td>陈佳钰</td><td>-</td><td>-</td><td>2026年仿人机器人任务赛（队伍：金牌垄断）</td><td><span class="badge-prize-blue">省级三等奖</span></td><td>刘芳正</td></tr>
-                            <tr class="award-row prov23"><td>都吉媛</td><td>-</td><td>-</td><td>2026年仿人机器人任务赛（队伍：金牌垄断）</td><td><span class="badge-prize-blue">省级三等奖</span></td><td>刘芳正</td></tr>
-                            <tr class="award-row prov23"><td>程依倩</td><td>-</td><td>-</td><td>2026年仿人机器人任务赛（队伍：金牌垄断）</td><td><span class="badge-prize-blue">省级三等奖</span></td><td>刘芳正</td></tr>
-                            <tr class="award-row prov23"><td>杨威</td><td>-</td><td>-</td><td>2026年仿人机器人任务赛（队伍：心如止水队）</td><td><span class="badge-prize-blue">省级三等奖</span></td><td>刘芳正</td></tr>
-                            <tr class="award-row prov23"><td>于兆云</td><td>-</td><td>-</td><td>2026年仿人机器人任务赛（队伍：心如止水队）</td><td><span class="badge-prize-blue">省级三等奖</span></td><td>刘芳正</td></tr>
-                            <tr class="award-row prov23"><td>李子琼</td><td>-</td><td>-</td><td>2026年仿人机器人任务赛（队伍：心如止水队）</td><td><span class="badge-prize-blue">省级三等奖</span></td><td>刘芳正</td></tr>
-                            <!-- 省级一等奖部分 -->
-                            <tr class="award-row prov1">
-                                <td>郭栩晖</td>
-                                <td>计算2303</td>
-                                <td>2310507310</td>
-                                <td>2026年全国大学生电子设计竞赛省级一等奖</td>
-                                <td><span class="badge-prize">省级一等奖</span></td>
-                                <td>刘芳正</td>
-                            </tr>
-                            <tr class="award-row prov1">
-                                <td>郭栩晖</td>
-                                <td>计算2303</td>
-                                <td>2310507310</td>
-                                <td>2025年第六届吉林省人工智能创新大赛省级一等奖</td>
-                                <td><span class="badge-prize">省级一等奖</span></td>
-                                <td>罗旗</td>
-                            </tr>
-                            <tr class="award-row prov1">
-                                <td>尹健</td>
-                                <td>计算2306</td>
-                                <td>2310507629</td>
-                                <td>2026年全国大学生电子设计竞赛省级一等奖</td>
-                                <td><span class="badge-prize">省级一等奖</span></td>
-                                <td>刘芳正</td>
-                            </tr>
-                            <tr class="award-row prov1">
-                                <td>尹健</td>
-                                <td>计算2306</td>
-                                <td>2310507629</td>
-                                <td>2025年第六届吉林省人工智能创新大赛一等奖</td>
-                                <td><span class="badge-prize">省级一等奖</span></td>
-                                <td>刘芳正</td>
-                            </tr>
-                            <tr class="award-row prov1">
-                                <td>王佳帅</td>
-                                <td>计算2307</td>
-                                <td>2310507729</td>
-                                <td>2026年全国大学生电子设计竞赛省级一等奖</td>
-                                <td><span class="badge-prize">省级一等奖</span></td>
-                                <td>刘芳正</td>
-                            </tr>
-                            <tr class="award-row prov1">
-                                <td>王佳帅</td>
-                                <td>计算2307</td>
-                                <td>2310507729</td>
-                                <td>2025年第六届吉林省人工智能创新大赛省级一等奖</td>
-                                <td><span class="badge-prize">省级一等奖</span></td>
-                                <td>罗旗</td>
-                            </tr>
-                            <tr class="award-row prov1">
-                                <td>赵松</td>
-                                <td>计算2306</td>
-                                <td>2310507636</td>
-                                <td>2025年第六届吉林省人工智能创新大赛一等奖</td>
-                                <td><span class="badge-prize">省级一等奖</span></td>
-                                <td>刘芳正</td>
-                            </tr>
-                            <tr class="award-row prov1">
-                                <td>任丽娜</td>
-                                <td>自动2503</td>
-                                <td>2510503319</td>
-                                <td>2025吉林省全地形机器人自主创新设计比赛省一</td>
-                                <td><span class="badge-prize">省级一等奖</span></td>
-                                <td>刘芳正</td>
-                            </tr>
-                            <tr class="award-row prov1">
-                                <td>朱佳妮</td>
-                                <td>自动2503</td>
-                                <td>2510503339</td>
-                                <td>2025吉林省全地形机器人自主创新设计比赛省一</td>
-                                <td><span class="badge-prize">省级一等奖</span></td>
-                                <td>-</td>
-                            </tr>
-                            <tr class="award-row prov1">
-                                <td>李梦娜</td>
-                                <td>自动2503</td>
-                                <td>2510503311</td>
-                                <td>2025吉林省全地形机器人自主创新设计比赛省一</td>
-                                <td><span class="badge-prize">省级一等奖</span></td>
-                                <td>刘芳正</td>
-                            </tr>
-                            <tr class="award-row prov1">
-                                <td>张鸿展</td>
-                                <td>自动2503</td>
-                                <td>2510503333</td>
-                                <td>2025吉林省全地形小车省一</td>
-                                <td><span class="badge-prize">省级一等奖</span></td>
-                                <td>刘芳正</td>
-                            </tr>
-
-                            <!-- 省级二/三等奖部分 -->
-                            <tr class="award-row prov23">
-                                <td>赵松</td>
-                                <td>计算2306</td>
-                                <td>2310507636</td>
-                                <td>2026年全国大学生电子设计竞赛省级二等奖</td>
-                                <td><span class="badge-prize-blue">省级二等奖</span></td>
-                                <td>罗旗</td>
-                            </tr>
-                            <tr class="award-row prov23">
-                                <td>赵权</td>
-                                <td>计算2305</td>
-                                <td>2310507535</td>
-                                <td>2026年全国大学生电子设计竞赛省级二等奖</td>
-                                <td><span class="badge-prize-blue">省级二等奖</span></td>
-                                <td>罗旗</td>
-                            </tr>
-                            <tr class="award-row prov23">
-                                <td>任祥宇</td>
-                                <td>自动2503</td>
-                                <td>2510503320</td>
-                                <td>仿生机器人大赛省级二等奖</td>
-                                <td><span class="badge-prize-blue">省级二等奖</span></td>
-                                <td>刘芳正</td>
-                            </tr>
-                            <tr class="award-row prov23">
-                                <td>金家贺</td>
-                                <td>自动2503</td>
-                                <td>2510503308</td>
-                                <td>吉林省高校大学生机器人大赛省二</td>
-                                <td><span class="badge-prize-blue">省级二等奖</span></td>
-                                <td>刘芳正</td>
-                            </tr>
-                            <tr class="award-row prov23">
-                                <td>任祥宇</td>
-                                <td>自动2503</td>
-                                <td>2510503320</td>
-                                <td>长通杯省级三等奖</td>
-                                <td><span class="badge-prize-blue">省级三等奖</span></td>
-                                <td>罗旗</td>
-                            </tr>
-                            <tr class="award-row prov23">
-                                <td>张旭</td>
-                                <td>自动2503</td>
-                                <td>2510503334</td>
-                                <td>2026（长通杯）全国大学生电子设计大赛省级三等奖</td>
-                                <td><span class="badge-prize-blue">省级三等奖</span></td>
-                                <td>罗旗</td>
-                            </tr>
-                            <tr class="award-row prov23">
-                                <td>金家贺</td>
-                                <td>自动2503</td>
-                                <td>2510503308</td>
-                                <td>长通杯省级三等奖</td>
-                                <td><span class="badge-prize-blue">省级三等奖</span></td>
-                                <td>罗旗</td>
-                            </tr>
-                            <tr class="award-row prov23">
-                                <td>杨傲康</td>
-                                <td>智能2501</td>
-                                <td>2510551130</td>
-                                <td>2025年吉林省冰雪创意大赛省级三等奖</td>
-                                <td><span class="badge-prize-blue">省级三等奖</span></td>
-                                <td>-</td>
-                            </tr>
-
+                            <tr class="award-row prov1"><td>尹健</td><td>计算2306</td><td><div class="award-event">2025年第六届吉林省大学生人工智能创新大赛（全地形机器人自主创新设计比赛）</div><small class="award-team">团队/作品：全地形机器人自主创新设计比赛</small></td><td><span class="badge-prize">省级一等奖</span></td><td>刘芳正</td></tr>
+                            <tr class="award-row prov1"><td>赵松</td><td>计算2306</td><td><div class="award-event">2025年第六届吉林省大学生人工智能创新大赛（全地形机器人自主创新设计比赛）</div><small class="award-team">团队/作品：全地形机器人自主创新设计比赛</small></td><td><span class="badge-prize">省级一等奖</span></td><td>刘芳正</td></tr>
+                            <tr class="award-row prov1"><td>李梦娜</td><td>自动2503</td><td><div class="award-event">2025年第六届吉林省大学生人工智能创新大赛（全地形机器人自主创新设计比赛）</div><small class="award-team">团队/作品：全地形机器人自主创新设计比赛</small></td><td><span class="badge-prize">省级一等奖</span></td><td>刘芳正</td></tr>
+                            <tr class="award-row prov1"><td>朱佳妮</td><td>自动2503</td><td><div class="award-event">2025年第六届吉林省大学生人工智能创新大赛（全地形机器人自主创新设计比赛）</div><small class="award-team">团队/作品：全地形机器人自主创新设计比赛</small></td><td><span class="badge-prize">省级一等奖</span></td><td>刘芳正</td></tr>
+                            <tr class="award-row prov1"><td>郭栩珲</td><td>—</td><td><div class="award-event">2025年第六届吉林省大学生人工智能创新大赛（全地形机器人自主创新设计比赛）</div><small class="award-team">团队/作品：全地形机器人自主创新设计比赛</small></td><td><span class="badge-prize">省级一等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov1"><td>张鸿展</td><td>自动2503</td><td><div class="award-event">2025年第六届吉林省大学生人工智能创新大赛（全地形机器人自主创新设计比赛）</div><small class="award-team">团队/作品：全地形机器人自主创新设计比赛</small></td><td><span class="badge-prize">省级一等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov1"><td>王佳帅</td><td>计算2307</td><td><div class="award-event">2025年第六届吉林省大学生人工智能创新大赛（全地形机器人自主创新设计比赛）</div><small class="award-team">团队/作品：全地形机器人自主创新设计比赛</small></td><td><span class="badge-prize">省级一等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov1"><td>任丽娜</td><td>自动2503</td><td><div class="award-event">2025年第六届吉林省大学生人工智能创新大赛（全地形机器人自主创新设计比赛）</div><small class="award-team">团队/作品：全地形机器人自主创新设计比赛</small></td><td><span class="badge-prize">省级一等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov23"><td>黄思盈</td><td>—</td><td><div class="award-event">2025年吉林省高校大学生机器人大赛</div><small class="award-team">团队/作品：人工智能赛——虚拟人直播营销大赛</small></td><td><span class="badge-prize-blue">省级三等奖</span></td><td>唐国坤、王彦旭</td></tr>
+                            <tr class="award-row prov23"><td>高昌</td><td>—</td><td><div class="award-event">2025年吉林省高校大学生机器人大赛</div><small class="award-team">团队/作品：人工智能赛——虚拟人直播营销大赛</small></td><td><span class="badge-prize-blue">省级三等奖</span></td><td>唐国坤、王彦旭</td></tr>
+                            <tr class="award-row prov23"><td>金姣</td><td>—</td><td><div class="award-event">2025年吉林省高校大学生机器人大赛</div><small class="award-team">团队/作品：人工智能赛——虚拟人直播营销大赛</small></td><td><span class="badge-prize-blue">省级三等奖</span></td><td>唐国坤、王彦旭</td></tr>
+                            <tr class="award-row prov23"><td>任祥宇</td><td>自动2503</td><td><div class="award-event">2025年吉林省高校大学生机器人大赛</div><small class="award-team">团队/作品：仿人机器人任务赛</small></td><td><span class="badge-prize-blue">省级二等奖</span></td><td>刘芳正</td></tr>
+                            <tr class="award-row prov23"><td>金家贺</td><td>自动2503</td><td><div class="award-event">2025年吉林省高校大学生机器人大赛</div><small class="award-team">团队/作品：仿人机器人任务赛</small></td><td><span class="badge-prize-blue">省级二等奖</span></td><td>刘芳正</td></tr>
+                            <tr class="award-row prov23"><td>马志鸿</td><td>—</td><td><div class="award-event">2025年吉林省高校大学生机器人大赛</div><small class="award-team">团队/作品：仿人机器人任务赛</small></td><td><span class="badge-prize-blue">省级二等奖</span></td><td>刘芳正</td></tr>
+                            <tr class="award-row prov23"><td>刘添硕</td><td>自动2503</td><td><div class="award-event">2026年中国大学生计算机设计大赛吉林省级赛</div><small class="award-team">团队/作品：时空穿梭者——基于跨镜追踪与轨迹预测的校园应急搜救保障系统</small></td><td><span class="badge-prize-blue">省级三等奖</span></td><td>刘芳正</td></tr>
+                            <tr class="award-row prov23"><td>崔馨月</td><td>—</td><td><div class="award-event">2026年中国大学生计算机设计大赛吉林省级赛</div><small class="award-team">团队/作品：时空穿梭者——基于跨镜追踪与轨迹预测的校园应急搜救保障系统</small></td><td><span class="badge-prize-blue">省级三等奖</span></td><td>刘芳正</td></tr>
+                            <tr class="award-row prov23"><td>张旭</td><td>自动2503</td><td><div class="award-event">2026年中国大学生计算机设计大赛吉林省级赛</div><small class="award-team">团队/作品：时空穿梭者——基于跨镜追踪与轨迹预测的校园应急搜救保障系统</small></td><td><span class="badge-prize-blue">省级三等奖</span></td><td>刘芳正</td></tr>
+                            <tr class="award-row prov23"><td>任祥宇</td><td>自动2503</td><td><div class="award-event">2026年中国大学生计算机设计大赛吉林省级赛</div><small class="award-team">团队/作品：时空穿梭者——基于跨镜追踪与轨迹预测的校园应急搜救保障系统</small></td><td><span class="badge-prize-blue">省级三等奖</span></td><td>刘芳正</td></tr>
+                            <tr class="award-row prov23"><td>金家贺</td><td>自动2503</td><td><div class="award-event">2026年中国大学生计算机设计大赛吉林省级赛</div><small class="award-team">团队/作品：时空穿梭者——基于跨镜追踪与轨迹预测的校园应急搜救保障系统</small></td><td><span class="badge-prize-blue">省级三等奖</span></td><td>刘芳正</td></tr>
+                            <tr class="award-row prov23"><td>蒋礼重</td><td>—</td><td><div class="award-event">2026年中国大学生计算机设计大赛吉林省级赛</div><small class="award-team">团队/作品：基于多模态行为大数据的大学生全息画像构建与学业/心理干预推荐系统</small></td><td><span class="badge-prize-blue">省级二等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov23"><td>徐方玉</td><td>—</td><td><div class="award-event">2026年中国大学生计算机设计大赛吉林省级赛</div><small class="award-team">团队/作品：基于多模态行为大数据的大学生全息画像构建与学业/心理干预推荐系统</small></td><td><span class="badge-prize-blue">省级二等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov23"><td>王喆森</td><td>—</td><td><div class="award-event">2026年中国大学生计算机设计大赛吉林省级赛</div><small class="award-team">团队/作品：基于多模态行为大数据的大学生全息画像构建与学业/心理干预推荐系统</small></td><td><span class="badge-prize-blue">省级二等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov23"><td>高昌</td><td>—</td><td><div class="award-event">2026年中国大学生计算机设计大赛吉林省级赛</div><small class="award-team">团队/作品：基于多模态行为大数据的大学生全息画像构建与学业/心理干预推荐系统</small></td><td><span class="badge-prize-blue">省级二等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov23"><td>丁依彤</td><td>自动2503</td><td><div class="award-event">2026年中国大学生计算机设计大赛吉林省级赛</div><small class="award-team">团队/作品：基于多模态行为大数据的大学生全息画像构建与学业/心理干预推荐系统</small></td><td><span class="badge-prize-blue">省级二等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov23"><td>李浩然</td><td>—</td><td><div class="award-event">2026年中国大学生计算机设计大赛吉林省级赛</div><small class="award-team">团队/作品：ai面试模拟平台</small></td><td><span class="badge-prize-blue">省级三等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov23"><td>谢雨珊</td><td>—</td><td><div class="award-event">2026年中国大学生计算机设计大赛吉林省级赛</div><small class="award-team">团队/作品：ai面试模拟平台</small></td><td><span class="badge-prize-blue">省级三等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov23"><td>王思娇</td><td>—</td><td><div class="award-event">2026年中国大学生计算机设计大赛吉林省级赛</div><small class="award-team">团队/作品：ai面试模拟平台</small></td><td><span class="badge-prize-blue">省级三等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov23"><td>姜婉迪</td><td>—</td><td><div class="award-event">2026年中国大学生计算机设计大赛吉林省级赛</div><small class="award-team">团队/作品：ai面试模拟平台</small></td><td><span class="badge-prize-blue">省级三等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row regional"><td>尹健</td><td>计算2306</td><td><div class="award-event">2026年第十七届中国大学生服务外包创新创业大赛（“万联易算杯”北部区域赛，人工智能专项赛道）</div><small class="award-team">团队/作品：人工智能专项赛道</small></td><td><span class="badge-prize-blue">区域赛二等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row regional"><td>王佳帅</td><td>计算2307</td><td><div class="award-event">2026年第十七届中国大学生服务外包创新创业大赛（“万联易算杯”北部区域赛，人工智能专项赛道）</div><small class="award-team">团队/作品：人工智能专项赛道</small></td><td><span class="badge-prize-blue">区域赛二等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row regional"><td>郭栩珲</td><td>—</td><td><div class="award-event">2026年第十七届中国大学生服务外包创新创业大赛（“万联易算杯”北部区域赛，人工智能专项赛道）</div><small class="award-team">团队/作品：人工智能专项赛道</small></td><td><span class="badge-prize-blue">区域赛三等奖</span></td><td>刘芳正</td></tr>
+                            <tr class="award-row regional"><td>赵松</td><td>计算2306</td><td><div class="award-event">2026年第十七届中国大学生服务外包创新创业大赛（“万联易算杯”北部区域赛，人工智能专项赛道）</div><small class="award-team">团队/作品：人工智能专项赛道</small></td><td><span class="badge-prize-blue">区域赛三等奖</span></td><td>刘芳正</td></tr>
+                            <tr class="award-row regional"><td>尹健</td><td>计算2306</td><td><div class="award-event">2026年第十七届中国大学生服务外包创新创业大赛（全国赛，人工智能专项赛道）</div><small class="award-team">团队/作品：人工智能专项赛道</small></td><td><span class="badge-prize-blue">国家级三等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row regional"><td>王佳帅</td><td>计算2307</td><td><div class="award-event">2026年第十七届中国大学生服务外包创新创业大赛（全国赛，人工智能专项赛道）</div><small class="award-team">团队/作品：人工智能专项赛道</small></td><td><span class="badge-prize-blue">国家级三等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row regional"><td>刘添硕</td><td>自动2503</td><td><div class="award-event">2026年第二十一届全国大学生智能汽车竞赛（分赛区）（疯狂电路）</div><small class="award-team">团队/作品：疯狂电路／罗小黑战队</small></td><td><span class="badge-prize-blue">分赛区三等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row regional"><td>张旭</td><td>自动2503</td><td><div class="award-event">2026年第二十一届全国大学生智能汽车竞赛（分赛区）（疯狂电路）</div><small class="award-team">团队/作品：疯狂电路／罗小黑战队</small></td><td><span class="badge-prize-blue">分赛区三等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row regional"><td>金家贺</td><td>自动2503</td><td><div class="award-event">2026年第二十一届全国大学生智能汽车竞赛（分赛区）（疯狂电路）</div><small class="award-team">团队/作品：疯狂电路／罗小黑战队</small></td><td><span class="badge-prize-blue">分赛区三等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row regional"><td>刘添硕</td><td>自动2503</td><td><div class="award-event">2026年第二十一届全国大学生智能汽车竞赛（分赛区）（走马观碑）</div><small class="award-team">团队/作品：走马观碑／罗小白战队</small></td><td><span class="badge-prize-blue">分赛区三等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row regional"><td>张旭</td><td>自动2503</td><td><div class="award-event">2026年第二十一届全国大学生智能汽车竞赛（分赛区）（走马观碑）</div><small class="award-team">团队/作品：走马观碑／罗小白战队</small></td><td><span class="badge-prize-blue">分赛区三等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row regional"><td>金家贺</td><td>自动2503</td><td><div class="award-event">2026年第二十一届全国大学生智能汽车竞赛（分赛区）（走马观碑）</div><small class="award-team">团队/作品：走马观碑／罗小白战队</small></td><td><span class="badge-prize-blue">分赛区三等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov1"><td>张旭</td><td>自动2503</td><td><div class="award-event">2026年第六届吉林省大学生人工智能创新大赛全地形机器人自主创新设计比赛</div><small class="award-team">团队/作品：张旭队</small></td><td><span class="badge-prize">省级一等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov1"><td>陈佳钰</td><td>—</td><td><div class="award-event">2026年第六届吉林省大学生人工智能创新大赛全地形机器人自主创新设计比赛</div><small class="award-team">团队/作品：张旭队</small></td><td><span class="badge-prize">省级一等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov1"><td>郑鹏旭</td><td>—</td><td><div class="award-event">2026年第六届吉林省大学生人工智能创新大赛全地形机器人自主创新设计比赛</div><small class="award-team">团队/作品：张旭队</small></td><td><span class="badge-prize">省级一等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov1"><td>于泽</td><td>—</td><td><div class="award-event">2026年第六届吉林省大学生人工智能创新大赛全地形机器人自主创新设计比赛</div><small class="award-team">团队/作品：张旭队</small></td><td><span class="badge-prize">省级一等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov1"><td>杨傲康</td><td>智能2501</td><td><div class="award-event">2026年第六届吉林省大学生人工智能创新大赛全地形机器人自主创新设计比赛</div><small class="award-team">团队/作品：杨傲康队</small></td><td><span class="badge-prize">省级一等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov1"><td>甘辛彤</td><td>—</td><td><div class="award-event">2026年第六届吉林省大学生人工智能创新大赛全地形机器人自主创新设计比赛</div><small class="award-team">团队/作品：杨傲康队</small></td><td><span class="badge-prize">省级一等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov1"><td>刘帝凯</td><td>智能2501</td><td><div class="award-event">2026年第六届吉林省大学生人工智能创新大赛全地形机器人自主创新设计比赛</div><small class="award-team">团队/作品：杨傲康队</small></td><td><span class="badge-prize">省级一等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov1"><td>郭栩珲</td><td>计算2303</td><td><div class="award-event">2026年（长通杯）吉林省大学生电子设计竞赛</div><small class="award-team">团队/作品：D组 660</small></td><td><span class="badge-prize">省级一等奖</span></td><td>刘芳正</td></tr>
+                            <tr class="award-row prov1"><td>尹健</td><td>计算2306</td><td><div class="award-event">2026年（长通杯）吉林省大学生电子设计竞赛</div><small class="award-team">团队/作品：D组 660</small></td><td><span class="badge-prize">省级一等奖</span></td><td>刘芳正</td></tr>
+                            <tr class="award-row prov1"><td>王佳帅</td><td>计算2307</td><td><div class="award-event">2026年（长通杯）吉林省大学生电子设计竞赛</div><small class="award-team">团队/作品：D组 660</small></td><td><span class="badge-prize">省级一等奖</span></td><td>刘芳正</td></tr>
+                            <tr class="award-row prov23"><td>赵权</td><td>计算2305</td><td><div class="award-event">2026年（长通杯）吉林省大学生电子设计竞赛</div><small class="award-team">团队/作品：D组 654</small></td><td><span class="badge-prize-blue">省级二等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov23"><td>赵松</td><td>计算2306</td><td><div class="award-event">2026年（长通杯）吉林省大学生电子设计竞赛</div><small class="award-team">团队/作品：D组 654</small></td><td><span class="badge-prize-blue">省级二等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov23"><td>李浩然</td><td>—</td><td><div class="award-event">2026年（长通杯）吉林省大学生电子设计竞赛</div><small class="award-team">团队/作品：D组 654</small></td><td><span class="badge-prize-blue">省级二等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov23"><td>任祥宇</td><td>自动2503</td><td><div class="award-event">2026年（长通杯）吉林省大学生电子设计竞赛</div><small class="award-team">团队/作品：D组 678</small></td><td><span class="badge-prize-blue">省级三等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov23"><td>金家贺</td><td>自动2503</td><td><div class="award-event">2026年（长通杯）吉林省大学生电子设计竞赛</div><small class="award-team">团队/作品：D组 678</small></td><td><span class="badge-prize-blue">省级三等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov23"><td>张旭</td><td>自动2503</td><td><div class="award-event">2026年（长通杯）吉林省大学生电子设计竞赛</div><small class="award-team">团队/作品：D组 678</small></td><td><span class="badge-prize-blue">省级三等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov23"><td>任祥宇</td><td>自动2503</td><td><div class="award-event">2026年仿人机器人任务赛</div><small class="award-team">团队/作品：队长说的对</small></td><td><span class="badge-prize-blue">省级二等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov23"><td>张旭</td><td>自动2503</td><td><div class="award-event">2026年仿人机器人任务赛</div><small class="award-team">团队/作品：队长说的对</small></td><td><span class="badge-prize-blue">省级二等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov23"><td>汤思仪</td><td>—</td><td><div class="award-event">2026年仿人机器人任务赛</div><small class="award-team">团队/作品：队长说的对</small></td><td><span class="badge-prize-blue">省级二等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov23"><td>金家贺</td><td>自动2503</td><td><div class="award-event">2026年仿人机器人任务赛</div><small class="award-team">团队/作品：张旭说的都对</small></td><td><span class="badge-prize-blue">省级二等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov23"><td>杨傲康</td><td>智能2501</td><td><div class="award-event">2026年仿人机器人任务赛</div><small class="award-team">团队/作品：张旭说的都对</small></td><td><span class="badge-prize-blue">省级二等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov23"><td>王珊珊</td><td>—</td><td><div class="award-event">2026年仿人机器人任务赛</div><small class="award-team">团队/作品：张旭说的都对</small></td><td><span class="badge-prize-blue">省级二等奖</span></td><td>罗旗</td></tr>
+                            <tr class="award-row prov23"><td>黄丹凤</td><td>—</td><td><div class="award-event">2026年仿人机器人任务赛</div><small class="award-team">团队/作品：摸鱼大队</small></td><td><span class="badge-prize-blue">省级三等奖</span></td><td>罗旗、刘芳正</td></tr>
+                            <tr class="award-row prov23"><td>骆思宇</td><td>—</td><td><div class="award-event">2026年仿人机器人任务赛</div><small class="award-team">团队/作品：摸鱼大队</small></td><td><span class="badge-prize-blue">省级三等奖</span></td><td>罗旗、刘芳正</td></tr>
+                            <tr class="award-row prov23"><td>赵菊彤</td><td>—</td><td><div class="award-event">2026年仿人机器人任务赛</div><small class="award-team">团队/作品：摸鱼大队</small></td><td><span class="badge-prize-blue">省级三等奖</span></td><td>罗旗、刘芳正</td></tr>
+                            <tr class="award-row prov23"><td>孟天宇</td><td>—</td><td><div class="award-event">2026年仿人机器人任务赛</div><small class="award-team">团队/作品：摸鱼小队</small></td><td><span class="badge-prize-blue">省级三等奖</span></td><td>罗旗、刘芳正</td></tr>
+                            <tr class="award-row prov23"><td>魏柳</td><td>—</td><td><div class="award-event">2026年仿人机器人任务赛</div><small class="award-team">团队/作品：摸鱼小队</small></td><td><span class="badge-prize-blue">省级三等奖</span></td><td>罗旗、刘芳正</td></tr>
+                            <tr class="award-row prov23"><td>梁娇娇</td><td>—</td><td><div class="award-event">2026年仿人机器人任务赛</div><small class="award-team">团队/作品：摸鱼小队</small></td><td><span class="badge-prize-blue">省级三等奖</span></td><td>罗旗、刘芳正</td></tr>
+                            <tr class="award-row prov23"><td>陈佳钰</td><td>—</td><td><div class="award-event">2026年仿人机器人任务赛</div><small class="award-team">团队/作品：金牌垄断</small></td><td><span class="badge-prize-blue">省级三等奖</span></td><td>刘芳正</td></tr>
+                            <tr class="award-row prov23"><td>都吉媛</td><td>—</td><td><div class="award-event">2026年仿人机器人任务赛</div><small class="award-team">团队/作品：金牌垄断</small></td><td><span class="badge-prize-blue">省级三等奖</span></td><td>刘芳正</td></tr>
+                            <tr class="award-row prov23"><td>程依倩</td><td>—</td><td><div class="award-event">2026年仿人机器人任务赛</div><small class="award-team">团队/作品：金牌垄断</small></td><td><span class="badge-prize-blue">省级三等奖</span></td><td>刘芳正</td></tr>
+                            <tr class="award-row prov23"><td>杨威</td><td>—</td><td><div class="award-event">2026年仿人机器人任务赛</div><small class="award-team">团队/作品：心如止水队</small></td><td><span class="badge-prize-blue">省级三等奖</span></td><td>刘芳正</td></tr>
+                            <tr class="award-row prov23"><td>于兆云</td><td>—</td><td><div class="award-event">2026年仿人机器人任务赛</div><small class="award-team">团队/作品：心如止水队</small></td><td><span class="badge-prize-blue">省级三等奖</span></td><td>刘芳正</td></tr>
+                            <tr class="award-row prov23"><td>李子琼</td><td>—</td><td><div class="award-event">2026年仿人机器人任务赛</div><small class="award-team">团队/作品：心如止水队</small></td><td><span class="badge-prize-blue">省级三等奖</span></td><td>刘芳正</td></tr>
                         </tbody>
                     </table>
                 </div>
@@ -1070,7 +918,7 @@
                         matchesFilter = true;
                     } else if (activeFilter === 'prov23' && row.classList.contains('prov23')) {
                         matchesFilter = true;
-                    } else if (activeFilter === 'school' && row.classList.contains('school')) {
+                    } else if (activeFilter === 'regional' && row.classList.contains('regional')) {
                         matchesFilter = true;
                     }
 
