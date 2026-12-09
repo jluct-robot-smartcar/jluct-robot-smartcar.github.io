@@ -757,7 +757,7 @@
 
                 <!-- 交互式动态筛选控件 -->
                 <div class="filter-controls">
-                    <input type="text" id="award-search" class="search-box" placeholder="🔍 输入姓名、班级、赛项、团队或奖项筛选...">
+                    <input type="text" id="award-search" class="search-box" placeholder="🔍 输入学生姓名搜索..." aria-label="按学生姓名搜索获奖记录" autocomplete="off">
                     <div class="filter-btns">
                         <button class="filter-btn active" data-filter="all">全部展示</button>
                         <button class="filter-btn" data-filter="prov1">省级一等奖</button>
@@ -908,8 +908,8 @@
 
             function filterTable() {
                 tableRows.forEach(row => {
-                    const textContent = row.textContent.toLowerCase();
-                    const matchesSearch = textContent.includes(searchText);
+                    const studentName = row.cells[0]?.textContent.trim().toLowerCase() || '';
+                    const matchesSearch = studentName.includes(searchText.trim());
                     
                     let matchesFilter = false;
                     if (activeFilter === 'all') {
